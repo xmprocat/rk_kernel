@@ -29,7 +29,7 @@ menuconfig DRM
 	  (/dev/agpgart) support if it is available for your platform.
 
 config DRM_MIPI_DBI
-	tristate
+	bool "MIPI DBI support"
 	depends on DRM
 	select DRM_KMS_HELPER
 

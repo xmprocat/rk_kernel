@@ -187,3 +187,18 @@ st7789_backlight: st7789-backlight {
 		spi-tx-bus-width = <1>;
 	};
 };
+
+&usb2phy {
+    status = "okay";
+};
+
+
+
+&u2phy_otg1 {
+    status = "okay";
+};
+
+&usb20_otg1 {
+    dr_mode = "host";
+    status = "okay";
+};
